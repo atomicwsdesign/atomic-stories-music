@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    "DEEP",
+    "POP",
+    "DANCE",
+    "ROCK",
+    "LATIN",
+    "CINEMA",
+    "EMOTION",
+    "TRAVEL"
+  ],
+  "artists": [
+    {
+      "id": "sascha-ende",
+      "name": "Sascha Ende",
+      "website": "https://ende.app/",
+      "termsUrl": "https://ende.app/fr/standard-license",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "tracks": []
+}
