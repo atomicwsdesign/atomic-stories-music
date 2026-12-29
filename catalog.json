@@ -20,5 +20,206 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
-  "tracks": []
+  "tracks": [
+    {
+      "id": "ende-13600",
+      "title": "Antes Todo Era Mejor",
+      "artistId": "sascha-ende",
+      "durationMs": 152970,
+      "category": "LATIN",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/antes-todo-era-mejor-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13600-antes-todo-era-mejor",
+      "sha256": "41fd95cde3ae9ddeb0ca0ed6f384bcef35ab9ab8f57fa0c0ea787ba7600fef21"
+    },
+    {
+      "id": "ende-13822",
+      "title": "Aya Re No [Tropical House]",
+      "artistId": "sascha-ende",
+      "durationMs": 224856,
+      "category": "TRAVEL",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/aya-re-no-tropical-house-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13822-aya-re-no-tropical-house",
+      "sha256": "818a175969e8d9549b6ccd401a2fe7187c52ee3b8ca9f88a00b0f5fc587fab40"
+    },
+    {
+      "id": "ende-13694",
+      "title": "Bumm Bumm Bumm",
+      "artistId": "sascha-ende",
+      "durationMs": 143760,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/bumm-bumm-bumm-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13694-bumm-bumm-bumm",
+      "sha256": "32eb31a42f5e0b3b0f6f3dd0d8467d613f9cb9c70d75daba31196c235cdf3ea9"
+    },
+    {
+      "id": "ende-13304",
+      "title": "Chill House Vol. 18",
+      "artistId": "sascha-ende",
+      "durationMs": 182496,
+      "category": "DEEP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/chill-house-vol-18-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13304-chill-house-vol-18",
+      "sha256": "ce319680f58e99ac841189097fbf52e11ec98b2af9318f7650dc99ed9d8ab8d5"
+    },
+    {
+      "id": "ende-13778",
+      "title": "Da Da Da",
+      "artistId": "sascha-ende",
+      "durationMs": 157968,
+      "category": "POP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/da-da-da-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13778-da-da-da",
+      "sha256": "91378edc08a75dd4f54a681519c5ff5330c330b7a73281b7b464a9c8d39f9d53"
+    },
+    {
+      "id": "ende-13892",
+      "title": "Da-da-da-da-da De-de-de-de",
+      "artistId": "sascha-ende",
+      "durationMs": 197208,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/da-da-da-da-da-de-de-de-de-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13892-da-da-da-da-da-de-de-de-de",
+      "sha256": "36e94bb87dd596f8c2cae49c8025d2a5ba66bcae2809162a19278729e9ebcae2"
+    },
+    {
+      "id": "ende-13353",
+      "title": "Fuck everything!",
+      "artistId": "sascha-ende",
+      "durationMs": 225096,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/fuck-everything-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13353-fuck-everything",
+      "sha256": "eceba72b281a2597b5a09a6708e96d24b7b73645487812e0297058553971d03f"
+    },
+    {
+      "id": "ende-13170",
+      "title": "Gang, Gang! Diggy diggy dig [the ant song]",
+      "artistId": "sascha-ende",
+      "durationMs": 92496,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/gang-gang-diggy-diggy-dig-the-ant-song-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13170-gang-gang-diggy-diggy-dig-the-ant-song",
+      "sha256": "4b0383399e80bae36599f23275bedac5dca20ca1765ca62bdbd6b4b7891c8b86"
+    },
+    {
+      "id": "ende-13554",
+      "title": "Mitákuye Oyás’iŋ [Club Edit]",
+      "artistId": "sascha-ende",
+      "durationMs": 220032,
+      "category": "DEEP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/mitakuye-oyasin-club-edit-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13554-mitakuye-oyasin-club-edit",
+      "sha256": "d65a9c90b378ce5642e00ee4ab781df8cbbced2ae099e6b5a2f5f4b55847b828"
+    },
+    {
+      "id": "ende-13832",
+      "title": "Rio Tropical",
+      "artistId": "sascha-ende",
+      "durationMs": 122328,
+      "category": "LATIN",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/rio-tropical-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13832-rio-tropical",
+      "sha256": "317f89973e87c76a9b1d5f7714ad1d7c579b99a8f00ea5593ab698e1ad288e35"
+    },
+    {
+      "id": "ende-13893",
+      "title": "Shut The Fuck Up",
+      "artistId": "sascha-ende",
+      "durationMs": 298416,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/shut-the-fuck-up-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13893-shut-the-fuck-up",
+      "sha256": "d6042e81b024343230cd53940fab67c0fe75f3d606949b149a03f26574503adc"
+    },
+    {
+      "id": "ende-13244",
+      "title": "Spain 2025 - Tropical House 1",
+      "artistId": "sascha-ende",
+      "durationMs": 189336,
+      "category": "TRAVEL",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/spain-2025-tropical-house-1-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13244-spain-2025-tropical-house-1",
+      "sha256": "2f10f8a44dab7a282df77badbec0362da01c4eb02b2eb117f0688c39b683c0ff"
+    },
+    {
+      "id": "ende-13618",
+      "title": "Spring of 2026",
+      "artistId": "sascha-ende",
+      "durationMs": 179923,
+      "category": "POP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/spring-of-2026-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13618-spring-of-2026",
+      "sha256": "e0e465bc850bd439d5f1e80fde65b2211a9605695c7ac1e7b522936358d9ec73"
+    },
+    {
+      "id": "ende-13639",
+      "title": "Summer Action 2026 Vol. 3",
+      "artistId": "sascha-ende",
+      "durationMs": 206923,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/summer-action-2026-vol-3-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13639-summer-action-2026-vol-3",
+      "sha256": "d6aff00ceaf96889c4f6531efeb5c3530c07a050e5a8575dd1f81ed9f514a325"
+    },
+    {
+      "id": "ende-13641",
+      "title": "Summer Action 2026 Vol. 5",
+      "artistId": "sascha-ende",
+      "durationMs": 206995,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/summer-action-2026-vol-5-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13641-summer-action-2026-vol-5",
+      "sha256": "56f3068ca2d31369a63d1cc6c3c4da3a2e0d8e4eac353bfca133302c623f8dc9"
+    },
+    {
+      "id": "ende-13649",
+      "title": "Techno Festival Vol. 3",
+      "artistId": "sascha-ende",
+      "durationMs": 129834,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/techno-festival-vol-3-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13649-techno-festival-vol-3",
+      "sha256": "d6e3bfc5e5c3ab1022c2709bfb1464cd133dec6bd39bee34b125e35837a79acc"
+    },
+    {
+      "id": "ende-13790",
+      "title": "The Summer of '96",
+      "artistId": "sascha-ende",
+      "durationMs": 228696,
+      "category": "POP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/the-summer-of-96-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13790-the-summer-of-96",
+      "sha256": "496aa1f0543cabef6a353e27ac885a16723b6daeac7617d89d4bcdd079fc4eed"
+    },
+    {
+      "id": "ende-13780",
+      "title": "Tick Tock",
+      "artistId": "sascha-ende",
+      "durationMs": 256416,
+      "category": "POP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/tick-tock-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13780-tick-tock",
+      "sha256": "185ad68236e6c32cf70d0936bdd65717aaa6a1b637ec75c4baf42bf6b03460c2"
+    },
+    {
+      "id": "ende-13785",
+      "title": "Tropical Island House 2026",
+      "artistId": "sascha-ende",
+      "durationMs": 147816,
+      "category": "TRAVEL",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/tropical-island-house-2026-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13785-tropical-island-house-2026",
+      "sha256": "d6e6e0d02046c319867c26c448ca0b5b1e9834e12f571e00f67fd51af01ec224"
+    },
+    {
+      "id": "ende-13403",
+      "title": "Ultimate Tropical Vol. 8",
+      "artistId": "sascha-ende",
+      "durationMs": 121200,
+      "category": "DEEP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/ultimate-tropical-vol-8-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13403-ultimate-tropical-vol-8",
+      "sha256": "75e6e34cbad3fb0986be477a459c483bb6baf9d4a9542869c55fba0cba69f923"
+    }
+  ]
 }
