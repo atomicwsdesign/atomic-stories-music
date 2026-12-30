@@ -220,6 +220,196 @@
       "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/ultimate-tropical-vol-8-by-ende-dot-app.mp3",
       "sourceUrl": "https://ende.app/en/song/13403-ultimate-tropical-vol-8",
       "sha256": "75e6e34cbad3fb0986be477a459c483bb6baf9d4a9542869c55fba0cba69f923"
+    },
+    {
+      "id": "ende-4667",
+      "title": "Are you scared yet (instrumental) (feat. Admiral Bob)",
+      "artistId": "sascha-ende",
+      "durationMs": 186850,
+      "category": "ROCK",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/are-you-scared-yet-instrumental-feat-admiral-bob-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/4667-are-you-scared-yet-instrumental-feat-admiral-bob",
+      "sha256": "122098d46d291bda10aeeb66c0957f70fa0584305fa1c22a3d1b0f0e6da78ae4"
+    },
+    {
+      "id": "ende-13787",
+      "title": "Bounce Like a Kangaroo in Australia",
+      "artistId": "sascha-ende",
+      "durationMs": 237720,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/bounce-like-a-kangaroo-in-australia-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13787-bounce-like-a-kangaroo-in-australia",
+      "sha256": "e06ed9eb372017b117bc9c307003c69f4af3764020a4235660e6561d7da0d103"
+    },
+    {
+      "id": "ende-13049",
+      "title": "Chill House Vol. 8",
+      "artistId": "sascha-ende",
+      "durationMs": 194040,
+      "category": "DEEP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/chill-house-vol-8-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13049-chill-house-vol-8",
+      "sha256": "0371a51c9243da26842ee1f3d7c74030b874d8fdaae09199bfafb6f6755d33fb"
+    },
+    {
+      "id": "ende-10346",
+      "title": "Cry",
+      "artistId": "sascha-ende",
+      "durationMs": 175229,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/cry-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/10346-cry",
+      "sha256": "31907d89ad752182f2b0c871f76da220ce1d2b3a1d61ab6974af203433210f19"
+    },
+    {
+      "id": "ende-13039",
+      "title": "Deep Trance Vol. 7",
+      "artistId": "sascha-ende",
+      "durationMs": 253488,
+      "category": "DEEP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/deep-trance-vol-7-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13039-deep-trance-vol-7",
+      "sha256": "4019f89f48507544321dcecab1c02fc655ce80c6bcf185b957a62d060fc4492b"
+    },
+    {
+      "id": "ende-13685",
+      "title": "Event Horizon",
+      "artistId": "sascha-ende",
+      "durationMs": 253243,
+      "category": "CINEMA",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/event-horizon-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13685-event-horizon",
+      "sha256": "e2daaa953505e7cb77a7060050bafa9186d4139aade0df486b00a766bc9c36bb"
+    },
+    {
+      "id": "ende-5132",
+      "title": "Just A Fool (feat. Zara Taylor)",
+      "artistId": "sascha-ende",
+      "durationMs": 211252,
+      "category": "EMOTION",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/just-a-fool-feat-zara-taylor-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/5132-just-a-fool-feat-zara-taylor",
+      "sha256": "63402e63e9654b650d781ee52c3105ee168a61f9ed5bb0220cc18197a002f8b1"
+    },
+    {
+      "id": "ende-12264",
+      "title": "Mango Sun",
+      "artistId": "sascha-ende",
+      "durationMs": 167856,
+      "category": "LATIN",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/mango-sun-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/12264-mango-sun",
+      "sha256": "c11d38a1ba1b64327ff75dc434d19a24415c662754c9b866f82320d7729e63ee"
+    },
+    {
+      "id": "ende-13644",
+      "title": "No Plan, Just War",
+      "artistId": "sascha-ende",
+      "durationMs": 193242,
+      "category": "ROCK",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/no-plan-just-war-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13644-no-plan-just-war",
+      "sha256": "ea9477a45f83177642d1d0ce8645e36c6eb249553b850dd807dbef86cf0ccc87"
+    },
+    {
+      "id": "ende-13955",
+      "title": "Spy Movie",
+      "artistId": "sascha-ende",
+      "durationMs": 168816,
+      "category": "CINEMA",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/spy-movie-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13955-spy-movie",
+      "sha256": "9fd77df85e712d35a95cceef4ce1469b18fce59bac4e922680534496ca8e515f"
+    },
+    {
+      "id": "ende-13640",
+      "title": "Summer Action 2026 Vol. 4",
+      "artistId": "sascha-ende",
+      "durationMs": 185970,
+      "category": "DANCE",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/summer-action-2026-vol-4-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13640-summer-action-2026-vol-4",
+      "sha256": "28ccbc3f21f4fb76c8f28aea16772072c7a6ee05fa16ff668fe89928cb587260"
+    },
+    {
+      "id": "ende-13682",
+      "title": "The gravity of now",
+      "artistId": "sascha-ende",
+      "durationMs": 229795,
+      "category": "POP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/the-gravity-of-now-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13682-the-gravity-of-now",
+      "sha256": "70eb0061d83616e2d95e372eb8c996f85664955f54890bc5b24c8109d6724abd"
+    },
+    {
+      "id": "ende-12948",
+      "title": "The Show Begins Vol. 4",
+      "artistId": "sascha-ende",
+      "durationMs": 59928,
+      "category": "ROCK",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/the-show-begins-vol-4-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/12948-the-show-begins-vol-4",
+      "sha256": "247be7aaa7f76bf8d3943561b9448782f9139d43c27b1c47d8c31f838904da64"
+    },
+    {
+      "id": "ende-12952",
+      "title": "The Show Begins Vol. 8",
+      "artistId": "sascha-ende",
+      "durationMs": 55968,
+      "category": "ROCK",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/the-show-begins-vol-8-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/12952-the-show-begins-vol-8",
+      "sha256": "97206118cfea7aa2fef7703aac3864c7db18f80f3e3e0d51ad5b8ed00f70ce75"
+    },
+    {
+      "id": "ende-13042",
+      "title": "Turf War Vol. 1",
+      "artistId": "sascha-ende",
+      "durationMs": 169920,
+      "category": "ROCK",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/turf-war-vol-1-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13042-turf-war-vol-1",
+      "sha256": "54af1ec05f6c220402fb00cd2dfd1431e840d4fb9b66d435c3a140aaf541bdd0"
+    },
+    {
+      "id": "ende-13046",
+      "title": "Turf War Vol. 5",
+      "artistId": "sascha-ende",
+      "durationMs": 179928,
+      "category": "ROCK",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/turf-war-vol-5-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13046-turf-war-vol-5",
+      "sha256": "ab896a2b5f03e69f15f701149a0157dc6de3941daa4ca420192331287d05771d"
+    },
+    {
+      "id": "ende-13425",
+      "title": "Ultimate Reggae Vol. 10",
+      "artistId": "sascha-ende",
+      "durationMs": 185976,
+      "category": "TRAVEL",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/ultimate-reggae-vol-10-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13425-ultimate-reggae-vol-10",
+      "sha256": "dd81cfcf05cf7a8cc24f6387a617291bd1bc51dcf87072c11f551bd10a074242"
+    },
+    {
+      "id": "ende-13424",
+      "title": "Ultimate Reggae Vol. 9",
+      "artistId": "sascha-ende",
+      "durationMs": 215448,
+      "category": "TRAVEL",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/ultimate-reggae-vol-9-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13424-ultimate-reggae-vol-9",
+      "sha256": "9626835386ee5d74bf6eacc558ea825761388b3a48e6c62cfd165703af6ae3ca"
+    },
+    {
+      "id": "ende-13412",
+      "title": "Ultimate Tropical Vol. 17",
+      "artistId": "sascha-ende",
+      "durationMs": 152736,
+      "category": "DEEP",
+      "audioUrl": "https://atomicwsdesign.github.io/atomic-stories-music/music/ultimate-tropical-vol-17-by-ende-dot-app.mp3",
+      "sourceUrl": "https://ende.app/en/song/13412-ultimate-tropical-vol-17",
+      "sha256": "b1554210a5f775e0069871e341da1c93d3a3aa8af8fa7b15ebddaac1fbb4ce3d"
     }
   ]
 }
